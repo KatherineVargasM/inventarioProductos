@@ -15,7 +15,7 @@
     <link rel="stylesheet" href="/inventario_productos/public/assets/vendor/fonts/boxicons.css" />
 
     <link rel="stylesheet" href="/inventario_productos/public/assets/vendor/css/core.css" class="template-customizer-core-css" />
-    <link rel="stylesheet" href="/inventARIO_productos/public/assets/vendor/css/theme-default.css" class="template-customizer-theme-css" />
+    <link rel="stylesheet" href="/inventario_productos/public/assets/vendor/css/theme-default.css" class="template-customizer-theme-css" />
     <link rel="stylesheet" href="/inventario_productos/public/assets/css/demo.css" />
 
     <link rel="stylesheet" href="/inventario_productos/public/assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.css" />
@@ -26,5 +26,4 @@
 </head>
 
 <body>
-    <div class="layout-wrapper layout-content-navbar">
-        <div class="layout-container">
+    
