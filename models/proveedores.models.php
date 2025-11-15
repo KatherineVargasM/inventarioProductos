@@ -56,5 +56,15 @@ class proveedores
         }
         $con->close();
     }
+    
+    public function totalProveedores(){
+        $con = new ClaseConectar();
+        $con = $con->ProcedimientoConectar();
+        $cadena = "SELECT count(*) as TOTAL FROM proveedores";
+        $datos = mysqli_query($con, $cadena);
+        $resultado = mysqli_fetch_assoc($datos);
+        return $resultado['TOTAL'];
+        $con->close();
+    }
 }
 ?>

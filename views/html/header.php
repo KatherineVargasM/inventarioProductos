@@ -19,6 +19,7 @@
                         <img src="/inventario_productos/public/assets/img/img_avatar.webp" alt class="w-px-40 h-auto rounded-circle" />
                     </div>
                 </a>
+                
                 <ul class="dropdown-menu dropdown-menu-end">
                     <li>
                         <a class="dropdown-item" href="#">
@@ -29,8 +30,8 @@
                                     </div>
                                 </div>
                                 <div class="flex-grow-1">
-                                    <span class="fw-semibold d-block">Admin</span>
-                                    <small class="text-muted">Administrator</small>
+                                    <span class="fw-semibold d-block">Usuario KVM</span>
+                                    <small class="text-muted">Admin</small>
                                 </div>
                             </div>
                         </a>
@@ -39,27 +40,13 @@
                         <div class="dropdown-divider"></div>
                     </li>
                     <li>
-                        <a class="dropdown-item" href="#">
-                            <i class="bx bx-user me-2"></i>
-                            <span class="align-middle">Mi Perfil</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="dropdown-item" href="#">
-                            <i class="bx bx-cog me-2"></i>
-                            <span class="align-middle">Configuración</span>
-                        </a>
-                    </li>
-                    <li>
-                        <div class="dropdown-divider"></div>
-                    </li>
-                    <li>
-                        <a class="dropdown-item" href="javascript:void(0);"> <i class="bx bx-power-off me-2"></i>
-                            <span class="align-middle">Cerrar Sesión</span>
+                        <a class="dropdown-item" href="salir.php"> 
+                            <i class="bx bx-power-off me-2"></i>
+                            <span class="align-middle">Salir</span>
                         </a>
                     </li>
                 </ul>
-            </li>
+                </li>
             </ul>
     </div>
 </nav>
